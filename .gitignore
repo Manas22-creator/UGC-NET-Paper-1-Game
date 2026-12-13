@@ -1,0 +1,66 @@
+
+# ==========================================
+# Operating system generated files
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# Code editors and workspace settings
+# ==========================================
+.vscode/
+.idea/
+*.code-workspace
+
+# ==========================================
+# Local environment files and secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# Logs
+# ==========================================
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ==========================================
+# Dependencies and generated build files
+# ==========================================
+node_modules/
+dist/
+build/
+out/
+coverage/
+
+# ==========================================
+# Temporary caches
+# ==========================================
+.cache/
+.vite/
+.parcel-cache/
+
+# ==========================================
+# Hosting platform local files
+# ==========================================
+.netlify/
+.vercel/
+
+# ==========================================
+# Temporary and backup files
+# ==========================================
+*.tmp
+*.bak
+*~
+
+# ==========================================
+# Downloaded archives and original study files
+# Not required to run the website
+# ==========================================
+*.zip
+*.doc
+*.docx
